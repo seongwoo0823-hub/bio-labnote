@@ -135,6 +135,26 @@
 "offset": 0
 },
 {
+"id": "ped",
+"short": "과교론",
+"title": "심화핵심 과학교육론 키워드&키센텐스 (김태이, 4판)",
+"subject": "ped",
+"parts": [
+{
+"file": "books/ped-1.pdf",
+"from": 1,
+"to": 214
+},
+{
+"file": "books/ped-2.pdf",
+"from": 215,
+"to": 468
+}
+],
+"pages": 468,
+"offset": 0
+},
+{
 "id": "prob-p1",
 "short": "문제1",
 "title": "문제편 · 세포학",
